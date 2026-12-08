@@ -2,6 +2,7 @@
   "name": "folderhop-promo",
   "version": "1.0.0",
   "private": true,
+  "license": "GPL-3.0-only",
   "description": "Remotion promotional videos and README demos for FolderHop",
   "scripts": {
     "build": "tsc --noEmit",

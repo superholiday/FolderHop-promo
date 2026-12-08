@@ -47,3 +47,7 @@ git push origin v1.0.1
 ```
 
 The CI matrix renders all compositions in parallel on `ubuntu-latest` and publishes all 14 media assets directly to GitHub Releases.
+
+## License
+
+Licensed under the [GNU General Public License v3.0 (GPL-3.0)](LICENSE).
