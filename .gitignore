@@ -1,0 +1,13 @@
+# Dependencies & Remotion cache
+/node_modules/
+/.remotion/
+
+# Generated audio & rendered media outputs (published via GitHub Releases)
+/public/audio/
+/out/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

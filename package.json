@@ -1,0 +1,25 @@
+{
+  "name": "folderhop-promo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion promotional videos and README demos for FolderHop",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "studio": "remotion studio",
+    "audio": "node scripts/generate-audio.mjs",
+    "render:all": "node scripts/render-all.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.285",
+    "@remotion/renderer": "4.0.285",
+    "@remotion/bundler": "4.0.285",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.285"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.7.3"
+  }
+}
